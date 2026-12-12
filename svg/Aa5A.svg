@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Aa5A U+14095  rosetta-hieroglyph-supplement v0.1. Units = font units, UPM 1000. font_y = 1000 - svg_y (baseline at svg y=1000). Ink below the baseline lies at svg y>1000 by design (overflow visible). Original outlines (c) 2026 contributors, SIL OFL 1.1. Part of the steering gear, lines horizontal and vertical. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1318 1000" width="1318" height="1000" overflow="visible" data-code="Aa5A" data-codepoint="U+14095" data-advance="1318" data-lsb="49" data-rsb="49" data-ymin="-235" data-ymax="985" data-stroke="20">
+<path fill="#000000" fill-rule="nonzero" d="M205 935 L205 1235 L381 1235 L381 347 L1269 347 L1269 171 L957 171 L957 15 L49 15 L49 935 Z M361 1215 L225 1215 L225 191 L1249 191 L1249 327 L361 327 Z M205 171 L205 915 L69 915 L69 35 L937 35 L937 171 Z"/>
+</svg>
